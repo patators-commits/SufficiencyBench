@@ -1,0 +1,20 @@
+{
+  "instance_id": "C02_ht_s2_asym_zchan",
+  "num_states": 2,
+  "initial_state": 0,
+  "transition_table": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "state_actions": [
+    0,
+    1
+  ],
+  "claimed_objective": "32767/327680"
+}

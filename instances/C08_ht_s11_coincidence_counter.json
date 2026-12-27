@@ -1,0 +1,36 @@
+{
+  "instance_id": "C08_ht_s11_coincidence_counter",
+  "problem_class": "finite_memory_automata",
+  "title": "11-State Clockless Self-Doubt Coincidence Counter with Safe Bypass Cost 3 (Theorem 20)",
+  "canon_theorem_ref": "Theorems 20, 25A(3) & Shannon DMC Finite-Memory Decoding",
+  "max_states": 11,
+  "num_observations": 2,
+  "num_actions": 3,
+  "horizon": 50,
+  "hypotheses": [
+    {
+      "prior": "1/2",
+      "obs_probs": [
+        "7/8",
+        "1/8"
+      ],
+      "action_losses": [
+        "0",
+        "30",
+        "3"
+      ]
+    },
+    {
+      "prior": "1/2",
+      "obs_probs": [
+        "5/8",
+        "3/8"
+      ],
+      "action_losses": [
+        "30",
+        "0",
+        "3"
+      ]
+    }
+  ]
+}

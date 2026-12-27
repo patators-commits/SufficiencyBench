@@ -1,0 +1,193 @@
+{
+  "instance_id": "B04_q1_dim4_msk_oks_split",
+  "problem_class": "polyhedral_q_consensus",
+  "title": "4D Cadastral (S, B) Layer Decomposition with 1 Reconstructed Building Outlier (q=1)",
+  "canon_theorem_ref": "Polyhedral q-Relaxed Threshold Certification (Ch. 5 & FIPS #2026162803)",
+  "dim": 4,
+  "num_baseline_sensors": 4,
+  "outlier_budget": 1,
+  "tau_safe": "1/10",
+  "target_gradient": [
+    "1",
+    "0",
+    "1",
+    "0"
+  ],
+  "target_offset": "0",
+  "prior_box_inequalities": [
+    [
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "0",
+        "-1",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "0",
+        "0",
+        "-1"
+      ],
+      "1"
+    ]
+  ],
+  "baseline_inequalities": [
+    [
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "1/20"
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "1/20"
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "1/20"
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        "1"
+      ]
+    ]
+  ],
+  "candidate_probes": [
+    {
+      "probe_id": "P_decoy_y_axis",
+      "cost": "1",
+      "inequalities": [
+        [
+          [
+            "0",
+            "1",
+            "0",
+            "1"
+          ],
+          "0"
+        ]
+      ]
+    },
+    {
+      "probe_id": "P_pinpoint_Sx",
+      "cost": "2",
+      "inequalities": [
+        [
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "1/20"
+        ]
+      ]
+    },
+    {
+      "probe_id": "P_heavy_grid",
+      "cost": "5",
+      "inequalities": [
+        [
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          "0"
+        ],
+        [
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "0"
+        ]
+      ]
+    }
+  ]
+}

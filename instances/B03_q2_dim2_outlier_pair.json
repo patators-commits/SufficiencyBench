@@ -1,0 +1,140 @@
+{
+  "instance_id": "B03_q2_dim2_outlier_pair",
+  "problem_class": "polyhedral_q_consensus",
+  "title": "2D Bilateral Outlier Consensus Requiring Dual-Axis Field Pin (q=2, M=5)",
+  "canon_theorem_ref": "Polyhedral q-Relaxed Threshold Certification (Ch. 5 & FIPS #2026162803)",
+  "dim": 2,
+  "num_baseline_sensors": 5,
+  "outlier_budget": 2,
+  "tau_safe": "1/10",
+  "target_gradient": [
+    "1",
+    "1"
+  ],
+  "target_offset": "0",
+  "prior_box_inequalities": [
+    [
+      [
+        "1",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "-1",
+        "0"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "1"
+      ],
+      "1"
+    ],
+    [
+      [
+        "0",
+        "-1"
+      ],
+      "1"
+    ]
+  ],
+  "baseline_inequalities": [
+    [
+      [
+        [
+          "0",
+          "1"
+        ],
+        "1/20"
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "1"
+        ],
+        "1/20"
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "1"
+        ],
+        "1/20"
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "1"
+        ],
+        "1"
+      ]
+    ],
+    [
+      [
+        [
+          "0",
+          "1"
+        ],
+        "1"
+      ]
+    ]
+  ],
+  "candidate_probes": [
+    {
+      "probe_id": "P_decoy_orth",
+      "cost": "1",
+      "inequalities": [
+        [
+          [
+            "1",
+            "-1"
+          ],
+          "0"
+        ]
+      ]
+    },
+    {
+      "probe_id": "P_anchor_x0",
+      "cost": "3/2",
+      "inequalities": [
+        [
+          [
+            "1",
+            "0"
+          ],
+          "1/20"
+        ]
+      ]
+    },
+    {
+      "probe_id": "P_full_2pt",
+      "cost": "4",
+      "inequalities": [
+        [
+          [
+            "1",
+            "0"
+          ],
+          "0"
+        ],
+        [
+          [
+            "0",
+            "1"
+          ],
+          "0"
+        ]
+      ]
+    }
+  ]
+}

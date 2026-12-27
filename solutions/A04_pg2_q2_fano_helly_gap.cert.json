@@ -1,0 +1,36 @@
+{
+  "instance_id": "A04_pg2_q2_fano_helly_gap",
+  "root_id": "n0",
+  "claimed_objective": "11/7",
+  "tree_nodes": [
+    {
+      "node_id": "n1",
+      "kind": "leaf",
+      "action_id": "line_0"
+    },
+    {
+      "node_id": "n3",
+      "kind": "leaf",
+      "action_id": "line_1"
+    },
+    {
+      "node_id": "n4",
+      "kind": "leaf",
+      "action_id": "line_4"
+    },
+    {
+      "node_id": "n2",
+      "kind": "query",
+      "query_id": "in_line_1",
+      "yes_child": "n3",
+      "no_child": "n4"
+    },
+    {
+      "node_id": "n0",
+      "kind": "query",
+      "query_id": "in_line_0",
+      "yes_child": "n1",
+      "no_child": "n2"
+    }
+  ]
+}

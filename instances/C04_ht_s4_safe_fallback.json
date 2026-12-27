@@ -1,0 +1,36 @@
+{
+  "instance_id": "C04_ht_s4_safe_fallback",
+  "problem_class": "finite_memory_automata",
+  "title": "4-State Automaton with Reserve Safe Action a_safe of Cost 1 vs Error Penalty 5 (Theorem 25A)",
+  "canon_theorem_ref": "Theorems 20, 25A(3) & Shannon DMC Finite-Memory Decoding",
+  "max_states": 4,
+  "num_observations": 2,
+  "num_actions": 3,
+  "horizon": 24,
+  "hypotheses": [
+    {
+      "prior": "1/2",
+      "obs_probs": [
+        "4/5",
+        "1/5"
+      ],
+      "action_losses": [
+        "0",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "prior": "1/2",
+      "obs_probs": [
+        "1/5",
+        "4/5"
+      ],
+      "action_losses": [
+        "5",
+        "0",
+        "1"
+      ]
+    }
+  ]
+}

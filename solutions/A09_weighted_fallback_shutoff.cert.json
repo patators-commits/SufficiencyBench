@@ -1,0 +1,36 @@
+{
+  "instance_id": "A09_weighted_fallback_shutoff",
+  "root_id": "n0",
+  "claimed_objective": "27/10",
+  "tree_nodes": [
+    {
+      "node_id": "n1",
+      "kind": "leaf",
+      "action_id": "block_C"
+    },
+    {
+      "node_id": "n3",
+      "kind": "leaf",
+      "action_id": "block_A"
+    },
+    {
+      "node_id": "n4",
+      "kind": "leaf",
+      "action_id": "block_B"
+    },
+    {
+      "node_id": "n2",
+      "kind": "query",
+      "query_id": "q_low",
+      "yes_child": "n3",
+      "no_child": "n4"
+    },
+    {
+      "node_id": "n0",
+      "kind": "query",
+      "query_id": "q_high",
+      "yes_child": "n1",
+      "no_child": "n2"
+    }
+  ]
+}

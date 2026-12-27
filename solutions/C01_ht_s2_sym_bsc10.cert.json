@@ -1,0 +1,20 @@
+{
+  "instance_id": "C01_ht_s2_sym_bsc10",
+  "num_states": 2,
+  "initial_state": 0,
+  "transition_table": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "state_actions": [
+    0,
+    1
+  ],
+  "claimed_objective": "1/10"
+}

@@ -1,0 +1,34 @@
+{
+  "instance_id": "C07_ht_s8_rare_drift",
+  "problem_class": "finite_memory_automata",
+  "title": "8-State Rare Catastrophic Drift Detector (12x Missed-Alarm Penalty), T=40",
+  "canon_theorem_ref": "Theorems 20, 25A(3) & Shannon DMC Finite-Memory Decoding",
+  "max_states": 8,
+  "num_observations": 2,
+  "num_actions": 2,
+  "horizon": 40,
+  "hypotheses": [
+    {
+      "prior": "3/4",
+      "obs_probs": [
+        "9/10",
+        "1/10"
+      ],
+      "action_losses": [
+        "0",
+        "4"
+      ]
+    },
+    {
+      "prior": "1/4",
+      "obs_probs": [
+        "1/4",
+        "3/4"
+      ],
+      "action_losses": [
+        "12",
+        "0"
+      ]
+    }
+  ]
+}

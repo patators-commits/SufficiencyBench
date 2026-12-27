@@ -1,0 +1,34 @@
+{
+  "title": "SufficiencyBench v1.0: Certified Exact-Rational Benchmark for Action Sufficiency, Polyhedral q-Relaxed Consensus, and Finite-Memory Automata",
+  "upload_type": "software",
+  "description": "<p><strong>SufficiencyBench v1.0</strong> is a cryptographically sealed (<code>SHA-256</code>), zero-dependency exact-rational benchmark suite of 25 discrete optimization, polyhedral Farkas/Motzkin consensus, and clockless finite-memory automaton synthesis instances accompanying the monograph <em>Action Sufficiency, Resource Economy, and Distributed Intelligence</em> (<a href=\"https://doi.org/10.5281/zenodo.25601138\">doi:10.5281/zenodo.25601138</a> / v2.0 <a href=\"https://doi.org/10.5281/zenodo.25689517\">doi:10.5281/zenodo.25689517</a>).</p><p>Includes standalone exact-rational certificate verifier (<code>verify.py</code>, zero external libraries, floating-point tolerances prohibited), 25 certified baseline solutions (including 9 open gap challenge instances), and classical textbook baseline suite (<code>classical_baselines.py</code>: Hyafil-Rivest Shannon / Pairwise GBS, standalone survey, first-touch k=1 latch) demonstrating strict exact-rational separation across 23/25 instances (+216.9% mean excess cost).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Action Sufficiency Theory",
+    "benchmark",
+    "exact rational optimization",
+    "hypergraph Helly gap",
+    "decision trees",
+    "Farkas certificate",
+    "finite-memory automata"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601138",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25689517",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

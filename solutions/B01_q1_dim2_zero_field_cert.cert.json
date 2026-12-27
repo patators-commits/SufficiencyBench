@@ -1,0 +1,75 @@
+{
+  "instance_id": "B01_q1_dim2_zero_field_cert",
+  "selected_probes": [],
+  "claimed_objective": "0",
+  "subset_certificates": [
+    {
+      "honest_sensors": [
+        0,
+        1,
+        2
+      ],
+      "cert_type": "safe_bound",
+      "farkas_multipliers": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "honest_sensors": [
+        0,
+        1,
+        3
+      ],
+      "cert_type": "safe_bound",
+      "farkas_multipliers": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "honest_sensors": [
+        0,
+        2,
+        3
+      ],
+      "cert_type": "safe_bound",
+      "farkas_multipliers": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "honest_sensors": [
+        1,
+        2,
+        3
+      ],
+      "cert_type": "safe_bound",
+      "farkas_multipliers": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  ]
+}

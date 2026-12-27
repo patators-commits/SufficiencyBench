@@ -1,0 +1,40 @@
+{
+  "instance_id": "C05_ht_s5_ternary_obs",
+  "num_states": 5,
+  "initial_state": 2,
+  "transition_table": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      2,
+      4,
+      4
+    ],
+    [
+      3,
+      4,
+      4
+    ]
+  ],
+  "state_actions": [
+    0,
+    0,
+    0,
+    1,
+    1
+  ],
+  "claimed_objective": "7837243321450132539645161/250000000000000000000000000"
+}

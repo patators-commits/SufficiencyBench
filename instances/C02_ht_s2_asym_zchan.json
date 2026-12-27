@@ -1,0 +1,34 @@
+{
+  "instance_id": "C02_ht_s2_asym_zchan",
+  "problem_class": "finite_memory_automata",
+  "title": "2-State Asymmetric Z-Channel Hypothesis Testing with Skewed Action Losses, T=15",
+  "canon_theorem_ref": "Theorems 20, 25A(3) & Shannon DMC Finite-Memory Decoding",
+  "max_states": 2,
+  "num_observations": 2,
+  "num_actions": 2,
+  "horizon": 15,
+  "hypotheses": [
+    {
+      "prior": "1/2",
+      "obs_probs": [
+        "1",
+        "0"
+      ],
+      "action_losses": [
+        "0",
+        "2"
+      ]
+    },
+    {
+      "prior": "1/2",
+      "obs_probs": [
+        "1/2",
+        "1/2"
+      ],
+      "action_losses": [
+        "3",
+        "0"
+      ]
+    }
+  ]
+}

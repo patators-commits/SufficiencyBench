@@ -1,0 +1,259 @@
+{
+  "benchmark": "SufficiencyBench",
+  "version": "1.0.0",
+  "date": "2026-12-25",
+  "reference_monograph_doi": "10.5281/zenodo.25601138",
+  "num_instances": 25,
+  "instances": [
+    {
+      "instance_id": "A01_kneser_suff_5_2",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Kneser Sufficiency Hypergraph K_suff(5,2) with Empty Pairwise Conflict Graph",
+      "best_known_objective": "7/5",
+      "best_known_decimal": 1.4,
+      "proven_lower_bound": "7/5",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A02_kneser_suff_7_3",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Kneser Sufficiency Hypergraph K_suff(7,3) with Empty Pairwise Conflict Graph",
+      "best_known_objective": "11/7",
+      "best_known_decimal": 1.571429,
+      "proven_lower_bound": "4/3",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A03_kneser_suff_9_4",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Kneser Sufficiency Hypergraph K_suff(9,4) with Empty Pairwise Conflict Graph",
+      "best_known_objective": "209/126",
+      "best_known_decimal": 1.65873,
+      "proven_lower_bound": "4/3",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A04_pg2_q2_fano_helly_gap",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Projective Plane PG(2,2) Sufficiency Covering (|Theta|=7, G_pair=empty, chi=3)",
+      "best_known_objective": "11/7",
+      "best_known_decimal": 1.571429,
+      "proven_lower_bound": "11/7",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A05_pg2_q3_plane_helly_gap",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Projective Plane PG(2,3) Sufficiency Covering (|Theta|=13, G_pair=empty, chi=4)",
+      "best_known_objective": "28/13",
+      "best_known_decimal": 2.153846,
+      "proven_lower_bound": "28/13",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A06_pg2_q4_plane_helly_gap",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Projective Plane PG(2,4) Sufficiency Covering (|Theta|=21, G_pair=empty, chi=5)",
+      "best_known_objective": "58/21",
+      "best_known_decimal": 2.761905,
+      "proven_lower_bound": "32/21",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A07_thresh_runs_rich12",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Theorem 26(2) Rich-Entropy 3-Run Chain (|Omega|=12)",
+      "best_known_objective": "5/3",
+      "best_known_decimal": 1.666667,
+      "proven_lower_bound": "5/3",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A08_thresh_runs_poor5",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Theorem 26(2) Low-Entropy 5-Run Alternating Chain (|Omega|=5)",
+      "best_known_objective": "12/5",
+      "best_known_decimal": 2.4,
+      "proven_lower_bound": "12/5",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "A09_weighted_fallback_shutoff",
+      "problem_class": "helly_hypergraph_drd",
+      "title": "Weighted Sufficiency Hypergraph with Universal Safe Fallback (Berger Support Letter)",
+      "best_known_objective": "27/10",
+      "best_known_decimal": 2.7,
+      "proven_lower_bound": "27/10",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B01_q1_dim2_zero_field_cert",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "Camera-Sufficient 2D Shift Consensus (q=1, M=4, 0 field probes needed)",
+      "best_known_objective": "0",
+      "best_known_decimal": 0.0,
+      "proven_lower_bound": "0",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B02_q1_dim2_1pt_field_lock",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "2D Reserve-Blocked Consensus Requiring 1 Field Control Point (q=1, M=3)",
+      "best_known_objective": "3/2",
+      "best_known_decimal": 1.5,
+      "proven_lower_bound": "3/2",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B03_q2_dim2_outlier_pair",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "2D Bilateral Outlier Consensus Requiring Dual-Axis Field Pin (q=2, M=5)",
+      "best_known_objective": "3/2",
+      "best_known_decimal": 1.5,
+      "proven_lower_bound": "3/2",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B04_q1_dim4_msk_oks_split",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "4D Cadastral (S, B) Layer Decomposition with 1 Reconstructed Building Outlier (q=1)",
+      "best_known_objective": "2",
+      "best_known_decimal": 2.0,
+      "proven_lower_bound": "2",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B05_q2_dim4_kpt_quarter",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "4D KPT Quarter Consensus under q=2 OKS Outliers (M_t = 0.10 m)",
+      "best_known_objective": "2",
+      "best_known_decimal": 2.0,
+      "proven_lower_bound": "2",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B06_q2_dim4_camera_clear",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "4D KPT Quarter Camera-Sufficient under Relaxed Tolerance (tau = 0.25 m, 0 field probes)",
+      "best_known_objective": "0",
+      "best_known_decimal": 0.0,
+      "proven_lower_bound": "0",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B07_q3_dim4_heavy_corruption",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "4D Multi-Sensor Consensus under q=3 Corrupted Channels (35 subsets)",
+      "best_known_objective": "2",
+      "best_known_decimal": 2.0,
+      "proven_lower_bound": "2",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "B08_q3_dim4_asymmetric_costs",
+      "problem_class": "polyhedral_q_consensus",
+      "title": "4D Asymmetric-Cost Geodetic Probe Synthesis (q=3, M=8, 56 subsets)",
+      "best_known_objective": "7/4",
+      "best_known_decimal": 1.75,
+      "proven_lower_bound": "7/4",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C01_ht_s2_sym_bsc10",
+      "problem_class": "finite_memory_automata",
+      "title": "2-State Symmetric Binary Hypothesis Testing on BSC(1/10), Horizon T=12",
+      "best_known_objective": "1/10",
+      "best_known_decimal": 0.1,
+      "proven_lower_bound": "1/10",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C02_ht_s2_asym_zchan",
+      "problem_class": "finite_memory_automata",
+      "title": "2-State Asymmetric Z-Channel Hypothesis Testing with Skewed Action Losses, T=15",
+      "best_known_objective": "32767/327680",
+      "best_known_decimal": 0.099997,
+      "proven_lower_bound": "32767/327680",
+      "status": "PROVEN_OPTIMAL",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C03_ht_s3_ladder_bsc15",
+      "problem_class": "finite_memory_automata",
+      "title": "3-State Finite-Memory Cover-Hellman Ladder on BSC(3/20), T=20 (Theorem 20)",
+      "best_known_objective": "5490128402537761222761243/52428800000000000000000000",
+      "best_known_decimal": 0.104716,
+      "proven_lower_bound": "68174810722673494175733/2621440000000000000000000",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C04_ht_s4_safe_fallback",
+      "problem_class": "finite_memory_automata",
+      "title": "4-State Automaton with Reserve Safe Action a_safe of Cost 1 vs Error Penalty 5 (Theorem 25A)",
+      "best_known_objective": "41867614607825483/119209289550781250",
+      "best_known_decimal": 0.351211,
+      "proven_lower_bound": "17069536142789463/119209289550781250",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C05_ht_s5_ternary_obs",
+      "problem_class": "finite_memory_automata",
+      "title": "5-State Automaton over Ternary Erasure-Noisy Sensor (|Y|=3), T=25",
+      "best_known_objective": "7837243321450132539645161/250000000000000000000000000",
+      "best_known_decimal": 0.031349,
+      "proven_lower_bound": "91347613112445137963/2500000000000000000000000",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C06_ht_s6_three_regimes",
+      "problem_class": "finite_memory_automata",
+      "title": "6-State 3-Hypothesis Clockless Regime Tracker, T=30",
+      "best_known_objective": "346468467724110116259092988233/5625000000000000000000000000000",
+      "best_known_decimal": 0.061594,
+      "proven_lower_bound": "147327090239233/186264514923095703125",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C07_ht_s8_rare_drift",
+      "problem_class": "finite_memory_automata",
+      "title": "8-State Rare Catastrophic Drift Detector (12x Missed-Alarm Penalty), T=40",
+      "best_known_objective": "10013436869745242992684885910647435477860580009334559/87960930222080000000000000000000000000000000000000000",
+      "best_known_decimal": 0.11384,
+      "proven_lower_bound": "1953630244689291936338184886631331631849873872140109/21990232555520000000000000000000000000000000000000000",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    },
+    {
+      "instance_id": "C08_ht_s11_coincidence_counter",
+      "problem_class": "finite_memory_automata",
+      "title": "11-State Clockless Self-Doubt Coincidence Counter with Safe Bypass Cost 3 (Theorem 20)",
+      "best_known_objective": "20092534372437974889983674726874781405363843333/8920298079412249256614287309059344602392166400",
+      "best_known_decimal": 2.252451,
+      "proven_lower_bound": "1410866118008709116464405887165445664918917479/1115037259926531157076785913632418075299020800",
+      "status": "OPEN_FINITE_MEMORY_OR_HELLY_GAP",
+      "baseline_author": "Aleksei Voskresenskii (SufficiencyBench v1.0, Dec 2026)"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "instance_id": "A08_thresh_runs_poor5",
+  "root_id": "n0",
+  "claimed_objective": "12/5",
+  "tree_nodes": [
+    {
+      "node_id": "n2",
+      "kind": "leaf",
+      "action_id": "act_0"
+    },
+    {
+      "node_id": "n3",
+      "kind": "leaf",
+      "action_id": "act_1"
+    },
+    {
+      "node_id": "n1",
+      "kind": "query",
+      "query_id": "le_0",
+      "yes_child": "n2",
+      "no_child": "n3"
+    },
+    {
+      "node_id": "n5",
+      "kind": "leaf",
+      "action_id": "act_0"
+    },
+    {
+      "node_id": "n7",
+      "kind": "leaf",
+      "action_id": "act_1"
+    },
+    {
+      "node_id": "n8",
+      "kind": "leaf",
+      "action_id": "act_0"
+    },
+    {
+      "node_id": "n6",
+      "kind": "query",
+      "query_id": "le_3",
+      "yes_child": "n7",
+      "no_child": "n8"
+    },
+    {
+      "node_id": "n4",
+      "kind": "query",
+      "query_id": "le_2",
+      "yes_child": "n5",
+      "no_child": "n6"
+    },
+    {
+      "node_id": "n0",
+      "kind": "query",
+      "query_id": "le_1",
+      "yes_child": "n1",
+      "no_child": "n4"
+    }
+  ]
+}

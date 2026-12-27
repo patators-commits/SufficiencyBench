@@ -1,0 +1,57 @@
+{
+  "instance_id": "B02_q1_dim2_1pt_field_lock",
+  "selected_probes": [
+    "P_anchor_x0"
+  ],
+  "claimed_objective": "3/2",
+  "subset_certificates": [
+    {
+      "honest_sensors": [
+        0,
+        1
+      ],
+      "cert_type": "safe_bound",
+      "farkas_multipliers": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "honest_sensors": [
+        0,
+        2
+      ],
+      "cert_type": "safe_bound",
+      "farkas_multipliers": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "honest_sensors": [
+        1,
+        2
+      ],
+      "cert_type": "safe_bound",
+      "farkas_multipliers": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "0"
+      ]
+    }
+  ]
+}
