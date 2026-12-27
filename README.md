@@ -1,5 +1,6 @@
 # SufficiencyBench v1.0 — Certified Exact-Rational Benchmark for Action Sufficiency, Polyhedral `q`-Relaxed Consensus, and Finite-Memory Automata
 
+[![Benchmark DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25693560.svg)](https://doi.org/10.5281/zenodo.25693560)
 [![Monograph DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25601138.svg)](https://doi.org/10.5281/zenodo.25601138)
 [![ORCID 0009-0001-8385-9704](https://img.shields.io/badge/ORCID-0009--0001--8385--9704-a6ce39)](https://orcid.org/0009-0001-8385-9704)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
@@ -48,6 +49,17 @@ To claim an improved primal upper bound on any `OPEN` instance in `baseline_reco
 ## Citation
 
 ```bibtex
+@software{voskresenskii2026sufficiencybench,
+  author       = {Voskresenskii, Aleksei},
+  title        = {{SufficiencyBench v1.0: Certified Exact-Rational Benchmark for Action Sufficiency, Polyhedral q-Relaxed Consensus, and Finite-Memory Automata}},
+  year         = {2026},
+  month        = dec,
+  version      = {v1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25693560},
+  url          = {https://doi.org/10.5281/zenodo.25693560}
+}
+
 @misc{voskresenskii2026sufficiency,
   author       = {Voskresenskii, Aleksei},
   title        = {Action Sufficiency, Resource Economy, and Distributed Intelligence},
